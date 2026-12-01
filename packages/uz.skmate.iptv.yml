@@ -1,0 +1,25 @@
+title: SkMate IPTV
+iconUri: https://skmate.uz/webosbrew/icon.png
+manifestUrl: https://skmate.uz/webosbrew/manifest.json
+category: multimedia
+pool: main
+description: |
+  A remote-friendly, open-source IPTV player for LG webOS TVs, from webOS 1 to the newest models.
+
+  - M3U/M3U8 playlists and Xtream Codes accounts
+  - TV guide (XMLTV), reminders and catch-up
+  - Favorites, channel and group reordering, search
+  - Parental lock, dark, OLED black and light themes
+  - Light build for old TVs, updates itself in the background
+
+  Free, no ads. No root required.
+  Source code: https://github.com/swensi17/skmate-iptv/tree/lg-tizen
+screenshots:
+  - url: https://raw.githubusercontent.com/swensi17/skmate-tv/main/docs/screenshots/home-dark-guide.jpg
+    caption: Channels with the TV guide
+  - url: https://raw.githubusercontent.com/swensi17/skmate-tv/main/docs/screenshots/guide.jpg
+    caption: TV guide
+  - url: https://raw.githubusercontent.com/swensi17/skmate-tv/main/docs/screenshots/categories.jpg
+    caption: Categories
+  - url: https://raw.githubusercontent.com/swensi17/skmate-tv/main/docs/screenshots/home-light-guide.jpg
+    caption: Light theme
